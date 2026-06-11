@@ -1,0 +1,42 @@
+[project]
+name = "eeg-analysis-template"
+version = "0.1.0"
+description = "Dorman Lab EEG/MNE analysis project"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "autoreject",
+  "dandi",
+  "h5py",
+  "ipykernel",
+  "ipympl",
+  "ipywidgets",
+  "matplotlib",
+  "mne",
+  "mne-bids",
+  "mne-connectivity",
+  "mne-icalabel",
+  "nibabel",
+  "numpy",
+  "pandas",
+  "polars",
+  "pyarrow",
+  "pynwb",
+  "pyprep",
+  "scipy",
+  "seaborn",
+  "statsmodels",
+  "tqdm"
+]
+
+[dependency-groups]
+dev = [
+  "pytest",
+  "ruff"
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
